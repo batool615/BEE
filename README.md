@@ -29,9 +29,6 @@ windows; visits flowers that grow on your desktop, sips their nectar and turns i
 in her beehive. She gets hungry and tired, grows fond of you, buzzes, and leaves little hearts.
 Everything is original pixel art drawn in code, and every sound is synthesized: no asset files.
 
-> BEE is a fork of [Zengo](https://github.com/Jayousi7/zengo) by jayousi7 (MIT), re-themed
-> from a cockatiel to a bee. The original copyright and licence are kept in `LICENSE`.
-
 ## Screenshots
 
 | Hive and hearts | Settings |
@@ -40,7 +37,7 @@ Everything is original pixel art drawn in code, and every sound is synthesized: 
 
 ## Install
 
-- **Installer** (Windows, from the [Releases page](../../releases/latest)): `bee-1.0.1-setup.exe`. Installs for you alone (no admin rights),
+- **Installer** (Windows, from the [Releases page](../../releases/latest)): `bee-1.0.2-setup.exe`. Installs for you alone (no admin rights),
   adds a Start-menu entry, an optional desktop icon and start-at-login, and an uninstaller.
 - **Portable**: `bee.exe`, a single file; just run it.
 - **From source**: `pip install -e .` then `bee` (or `python -m bee`). Needs Python 3.11+.
@@ -108,4 +105,4 @@ hive), `ui/` (Qt windows, tray, settings), `sounds.py`, `app.py`.
 
 ## Licence
 
-MIT. Copyright (c) 2026 jayousi7 (original Zengo) and BEE contributors. See `LICENSE`.
+MIT. See `LICENSE` for the copyright and permission notices.

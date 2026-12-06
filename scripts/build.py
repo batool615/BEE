@@ -19,6 +19,7 @@ def main() -> None:
             str(ROOT / "src" / "bee" / "__main__.py"),
             "--name=bee",
             "--onefile",
+            f"--add-data={ROOT / 'LICENSE'}:.",
             "--windowed",  # no console window on Windows
             f"--icon={ROOT / 'packaging' / 'icons' / 'bee.ico'}",  # (Windows only)
             "--noconfirm",

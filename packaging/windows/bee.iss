@@ -16,7 +16,7 @@ AppName=BEE
 AppVersion={#Version}
 AppVerName=BEE {#Version}
 AppPublisher=BEE
-AppPublisherURL=https://github.com/Jayousi7/zengo
+AppPublisherURL=https://github.com/batool615/BEE
 DefaultDirName={autopf}\BEE
 DefaultGroupName=BEE
 DisableProgramGroupPage=yes
@@ -31,11 +31,12 @@ WizardStyle=modern
 CloseApplications=yes
 
 [Tasks]
-Name: "desktopicon"; Description: "Put BEE on the desktop"; Flags: unchecked
+Name: "desktopicon"; Description: "Put BEE on the desktop"
 Name: "startatlogin"; Description: "Start BEE when I log in"
 
 [Files]
 Source: "{#Source}"; DestDir: "{app}"; DestName: "bee.exe"; Flags: ignoreversion
+Source: "..\..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\BEE"; Filename: "{app}\bee.exe"

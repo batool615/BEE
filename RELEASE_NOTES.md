@@ -1,7 +1,6 @@
-## BEE 1.0.1: first public release
+## BEE 1.0.2
 
-BEE is a cute pixel-art honeybee that lives on your desktop, built on the MIT-licensed
-[Zengo](https://github.com/Jayousi7/zengo) desktop pet by jayousi7.
+BEE is a cute pixel-art honeybee that lives on your desktop.
 
 ### Highlights
 - Original yellow-and-black bee pixel art with flying, hovering, walking, sleeping and happy animations
@@ -14,11 +13,11 @@ BEE is a cute pixel-art honeybee that lives on your desktop, built on the MIT-li
 - Windows 10 and 11
 
 ### Downloads
-- `bee-1.0.1-setup.exe`: installer (current user, no admin rights, optional start at login)
+- `bee-1.0.2-setup.exe`: installer (current user, no admin rights, optional start at login)
 - `bee.exe`: portable single file
 - `bee-linux-x86_64`: Linux binary (X11 or XWayland)
 
 ### Notes
 - The executables are not code-signed, so Windows SmartScreen may warn on first run
   ("More info" > "Run anyway").
-- Licence: MIT. The original Zengo copyright is preserved in `LICENSE`.
+- Licence: MIT. See `LICENSE` for copyright and permission notices.
